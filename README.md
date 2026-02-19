@@ -11,7 +11,7 @@ Je suis une personne plutôt proactive dans ce que je fais, quand je trouve un t
 
 ## [MDN] Vous souhaitez nous aider ?
 
-![](./assets/mdn-contribute.png)
+![](assets/mdn-contribute.png)
 
 1. [Bifurquez le dépôt GitHub mdn#translated-content](https://github.com/mdn/translated-content)
     > La base, on ne touche pas la branche principale (`main`) sur le dépôt principal voyons ! :D
@@ -37,7 +37,7 @@ Je suis une personne plutôt proactive dans ce que je fais, quand je trouve un t
 
 ## [MDN] Mes outils qui ont été reconnus
 
-![](./assets/mdn-awesome.png)
+![](assets/mdn-awesome.png)
 
 Merci aux équipes employées MDN qui m'ont demandé de publier mes outils communautaires sur [mdn#awesome](https://github.com/mdn/awesome) :heart: et qui ont validé cette publication !
 
